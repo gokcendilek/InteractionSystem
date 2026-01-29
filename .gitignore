@@ -49,6 +49,12 @@ ExportedObj/
 *.opendb
 *.VC.db
 
+# macOS
+.DS_Store
+
+# Rider/Unity .slnx files
+*.slnx
+
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
