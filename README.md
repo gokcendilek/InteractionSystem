@@ -108,10 +108,10 @@ Temel yapı:
 ### Prefab Kuralları
 | Kural | Uygulandı | Notlar |
 |-------|-----------|--------|
-| Transform (0,0,0) | [ ] | Sahne kurulumu sırasında |
-| Pivot bottom-center | [ ] | Sahne kurulumu sırasında |
-| Collider tercihi | [ ] | Sahne kurulumu sırasında |
-| Hierarchy yapısı | [ ] | Sahne kurulumu sırasında |
+| Transform (0,0,0) | [x] | Sahne kurulumu sırasında |
+| Pivot bottom-center | [x] | Sahne kurulumu sırasında |
+| Collider tercihi | [x] | Sahne kurulumu sırasında |
+| Hierarchy yapısı | [x] | Sahne kurulumu sırasında |
 
 ### Zorlandığım Noktalar
 > Prefab kurallarını (pivot, collider tercihi, hiyerarşi) birebir sahne üzerinde uygulamak için
@@ -124,30 +124,30 @@ Temel yapı:
 
 ### Zorunlu (Must Have)
 - [x] Core Interaction System
-  - [x] / [ ] IInteractable interface
-  - [x] / [ ] InteractionDetector
-  - [x] / [ ] Range kontrolü
+  - [x] IInteractable interface
+  - [x] InteractionDetector
+  - [x] Range kontrolü
 
 - [x] Interaction Types
-  - [x] / [ ] Instant
-  - [x] / [ ] Hold
-  - [x] / [ ] Toggle
+  - [x] Instant
+  - [x] Hold
+  - [x] Toggle
 
 - [x] Interactable Objects
-  - [x] / [ ] Door (locked/unlocked)
-  - [x] / [ ] Key Pickup
-  - [x] / [ ] Switch/Lever
-  - [x] / [ ] Chest/Container
+  - [x] Door (locked/unlocked)
+  - [x] Key Pickup
+  - [x] Switch/Lever
+  - [x] Chest/Container
 
 - [x] UI Feedback
-  - [x] / [ ] Interaction prompt
-  - [x] / [ ] Dynamic text
-  - [x] / [ ] Hold progress bar
-  - [x] / [ ] Cannot interact feedback
+  - [x] Interaction prompt
+  - [x] Dynamic text
+  - [x] Hold progress bar
+  - [x] Cannot interact feedback
 
 - [x] Simple Inventory
-  - [x] / [ ] Key toplama
-  - [x] / [ ] UI listesi
+  - [x] Key toplama
+  - [x] UI listesi
 
 ### Bonus (Nice to Have)
 - [ ] Animation entegrasyonu

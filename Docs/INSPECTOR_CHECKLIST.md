@@ -7,80 +7,80 @@ Bu checklist, sahne kurulumu sırasında Inspector’da doğru değerlerin giril
 ## Player
 
 ### Inventory
-- [ ] Starting Keys list boş veya test için dolduruldu
+- [x] Starting Keys list boş veya test için dolduruldu
 
 ### InteractionDetector
-- [ ] Player Camera: Player Camera referansı
-- [ ] Interaction Range: 2.5
-- [ ] Detection Range: 4
-- [ ] Interactable Mask: Interactable layer
-- [ ] Interact Key: E
-- [ ] Inventory: Player Inventory referansı
-- [ ] Prompt UI: InteractionPromptUI referansı
+- [x] Player Camera: Player Camera referansı
+- [x] Interaction Range: 2.5
+- [x] Detection Range: 4
+- [x] Interactable Mask: Interactable layer
+- [x] Interact Key: E
+- [x] Inventory: Player Inventory referansı
+- [x] Prompt UI: InteractionPromptUI referansı
 
 ---
 
 ## UI
 
 ### InteractionPromptUI
-- [ ] Root: InteractionPromptRoot
-- [ ] Prompt Text: PromptText (Text)
-- [ ] Hold Progress Image: HoldProgress (Image - Filled)
-- [ ] Out Of Range Text: "Out of range"
-- [ ] Disabled Color: Red
+- [x] Root: InteractionPromptRoot
+- [x] Prompt Text: PromptText (Text)
+- [x] Hold Progress Image: HoldProgress (Image - Filled)
+- [x] Out Of Range Text: "Out of range"
+- [x] Disabled Color: Red
 
 ### InventoryUI
-- [ ] Inventory: Player Inventory
-- [ ] List Text: InventoryText (Text)
-- [ ] Empty Text: "No items"
+- [x] Inventory: Player Inventory
+- [x] List Text: InventoryText (Text)
+- [x] Empty Text: "No items"
 
 ---
 
 ## Door (P_Door)
 
-- [ ] DoorInteractable component eklendi
-- [ ] Is Locked: true (ilk test için)
-- [ ] Required Key: KeyDefinition_Red
-- [ ] Door Transform: kapı mesh objesi
-- [ ] Open Rotation: (0, 90, 0)
-- [ ] Closed Rotation: (0, 0, 0)
-- [ ] Use Local Rotation: true
-- [ ] Collider var ve Interactable layer’da
+- [x] DoorInteractable component eklendi
+- [x] Is Locked: true (ilk test için)
+- [x] Required Key: KeyDefinition_Red
+- [x] Door Transform: kapı mesh objesi
+- [x] Open Rotation: (0, 90, 0)
+- [x] Closed Rotation: (0, 0, 0)
+- [x] Use Local Rotation: true
+- [x] Collider var ve Interactable layer’da
 
 ---
 
 ## Key Pickup (P_Key_Red / P_Key_Blue)
 
-- [ ] KeyPickupInteractable component eklendi
-- [ ] Key Definition: ilgili key asset
-- [ ] Pickup Prompt: "Press E to Pick Up"
-- [ ] Collider var ve Interactable layer’da
+- [x] KeyPickupInteractable component eklendi
+- [x] Key Definition: ilgili key asset
+- [x] Pickup Prompt: "Press E to Pick Up"
+- [x] Collider var ve Interactable layer’da
 
 ---
 
 ## Switch (P_Switch)
 
-- [ ] SwitchInteractable component eklendi
-- [ ] On Activated: DoorInteractable.Toggle()
-- [ ] On Deactivated: DoorInteractable.Toggle()
-- [ ] Collider var ve Interactable layer’da
+- [x] SwitchInteractable component eklendi
+- [x] On Activated: DoorInteractable.Toggle()
+- [x] On Deactivated: DoorInteractable.Toggle()
+- [x] Collider var ve Interactable layer’da
 
 ---
 
 ## Chest (P_Chest)
 
-- [ ] ChestInteractable component eklendi
-- [ ] Contained Item: KeyDefinition_Blue
-- [ ] Open Prompt: "Hold E to Open"
-- [ ] Collider var ve Interactable layer’da
+- [x] ChestInteractable component eklendi
+- [x] Contained Item: KeyDefinition_Blue
+- [x] Open Prompt: "Hold E to Open"
+- [x] Collider var ve Interactable layer’da
 
 ---
 
 ## Scene Organizasyonu
 
-- [ ] @System root objesi var
-- [ ] @UI root objesi var
-- [ ] World root objesi var
-- [ ] Gameplay root objesi var
-- [ ] Gameplay/Interactables altında tüm interactable objeler
+- [x] @System root objesi var
+- [x] @UI root objesi var
+- [x] World root objesi var
+- [x] Gameplay root objesi var
+- [x] Gameplay/Interactables altında tüm interactable objeler
 
