@@ -8,7 +8,7 @@
 | Unity Versiyonu | 6000.0.58f2 |
 | Render Pipeline | URP |
 | Case Süresi | 12 saat |
-| Tamamlanma Oranı | %70 |
+| Tamamlanma Oranı | Core requirements tamamlandı|
 
 ---
 
@@ -31,17 +31,18 @@ git clone https://github.com/gokcendilekalak/InteractionSystem.git
 | Tuş | Aksiyon |
 |-----|---------|
 | E | Etkileşim |
-| - | Hareket kontrolü yok (player controller eklenmedi) |
+| - |Bu case, interaction sistemine odaklanmaktadır.
+Gelişmiş hareket/animasyon sistemleri kapsam dışı tutulmuştur. |
 
 ### Test Senaryoları
 1. **Door Test:**
-   - Kapıya yaklaşın (player controller yoksa objeyi yaklaştırın)
+   - Kapıya yaklaşın 
    - "Press E to Open" mesajını görün
    - E'ye basın, kapı açılsın
    - Tekrar basın, kapı kapansın
 
 2. **Key + Locked Door Test:**
-   - Kilitli kapıya yaklaşın (gerekirse objeleri yaklaştırın)
+   - Kilitli kapıya yaklaşın 
    - "Locked - Key Required" mesajını görün
    - Anahtarı bulun ve toplayın
    - Kilitli kapıya geri dönün, şimdi açılabilir olmalı
