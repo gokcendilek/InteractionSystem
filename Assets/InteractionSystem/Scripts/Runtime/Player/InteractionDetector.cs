@@ -238,6 +238,10 @@ namespace InteractionSystem.Runtime.Player
 
             if (m_PromptUI == null || m_PlayerCamera == null)
             {
+                if (m_PromptUI != null)
+                {
+                    m_PromptUI.Hide();
+                }
                 return;
             }
 

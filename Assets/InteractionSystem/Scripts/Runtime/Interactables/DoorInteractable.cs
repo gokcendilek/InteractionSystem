@@ -73,6 +73,11 @@ namespace InteractionSystem.Runtime.Interactables
 
         protected override void Interact(InteractionContext context)
         {
+            if (m_IsLocked && !HasRequiredKey(context))
+            {
+                return;
+            }
+
             if (m_IsLocked && HasRequiredKey(context))
             {
                 m_IsLocked = false;
