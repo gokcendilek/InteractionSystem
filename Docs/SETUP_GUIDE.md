@@ -191,11 +191,11 @@ Gameplay
 
 ## 11) Test Checklist
 
-- [x] Player E ile interaction tetikliyor
-- [x] En yakın interactable seçiliyor
-- [x] Out-of-range text gösteriliyor
-- [x] Hold progress bar doluyor ve resetleniyor
-- [x] Key pickup inventory’ye ekleniyor
-- [x] Locked door key gerektiriyor
-- [x] Switch door’u tetikliyor
-- [x] Chest yalnızca bir kez açılıyor
+- [ ] Player E ile interaction tetikliyor
+- [ ] En yakın interactable seçiliyor
+- [ ] Out-of-range text gösteriliyor
+- [ ] Hold progress bar doluyor ve resetleniyor
+- [ ] Key pickup inventory’ye ekleniyor
+- [ ] Locked door key gerektiriyor
+- [ ] Switch door’u tetikliyor
+- [ ] Chest yalnızca bir kez açılıyor
