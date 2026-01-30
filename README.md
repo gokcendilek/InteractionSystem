@@ -166,7 +166,9 @@ Temel yapı:
 2. Bonus özellikler - animasyon/ses/outline eklenmedi
 
 ### Bilinen Bug'lar
-1. Bilinmiyor - sahne kurulumu sonrası test edilmelidir
+1. Unity 6 (6000.0.58f2) UIElements/TextCore editor bug'u nedeniyle konsolda
+   zaman zaman font/render hatalari gorulebilir. Editor restart veya Library
+   temizligi ile duzelir; proje koduyla ilgili degildir.
 
 ### İyileştirme Önerileri
 1. Interaction highlight eklenebilir
