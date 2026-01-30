@@ -55,6 +55,9 @@ ExportedObj/
 # Rider/Unity .slnx files
 *.slnx
 
+# Editor settings
+.vscode/
+
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
