@@ -114,10 +114,7 @@ Temel yapı:
 | Collider tercihi | [x] | Sahne kurulumu sırasında |
 | Hierarchy yapısı | [x] | Sahne kurulumu sırasında |
 
-### Zorlandığım Noktalar
-> Prefab kurallarını (pivot, collider tercihi, hiyerarşi) birebir sahne üzerinde uygulamak için
-> daha fazla zaman gerekiyordu; bu nedenle prefab/scene setup kısmını dökümantasyonla
-> netleştirdim ve sahnede manuel kuruluma bıraktım.
+
 
 ---
 
@@ -150,30 +147,20 @@ Temel yapı:
   - [x] Key toplama
   - [x] UI listesi
 
-### Bonus (Nice to Have)
-- [ ] Animation entegrasyonu
-- [ ] Sound effects
-- [ ] Multiple keys / color-coded
-- [ ] Interaction highlight
-- [ ] Save/Load states
-- [ ] Chained interactions
+
 
 ---
 
 ## Bilinen Limitasyonlar
 
-### Tamamlanamayan Özellikler
-1. Sahne ve prefab kurulumu - Unity tarafında manuel kurulum gerekiyor
-2. Bonus özellikler - animasyon/ses/outline eklenmedi
+
 
 ### Bilinen Bug'lar
 1. Unity 6 (6000.0.58f2) UIElements/TextCore editor bug'u nedeniyle konsolda
    zaman zaman font/render hatalari gorulebilir. Editor restart veya Library
    temizligi ile duzelir; proje koduyla ilgili degildir.
 
-### İyileştirme Önerileri
-1. Interaction highlight eklenebilir
-2. Save/Load state sistemi eklenebilir
+
 
 ---
 
